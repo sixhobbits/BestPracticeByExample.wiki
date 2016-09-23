@@ -1,9 +1,10 @@
 # Using Git
 
 
-## Create a new branch to work on a feature
+## Create a new branch to work on a feature and push it to origin
 ```
 git checkout -b <feature-echobot>
+git push origin <feature-echobot>
 ```
 
 ## Merge your feature into master (after review)
