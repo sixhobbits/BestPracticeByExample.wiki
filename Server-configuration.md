@@ -54,4 +54,7 @@ source nsenv/bin/activate
 ```
 sudo apt update
 sudo apt install postgresql
+sudo apt install libpq-dev
+pip install sqlalchemy
+pip install psycopg2 
 ```
