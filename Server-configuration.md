@@ -23,11 +23,35 @@ TODO: Disable root ssh?
 
 
 
-## Install software
+## Install the basics
 
 ``` bash
 sudo apt update
 sudo apt install git
 sudo apt install python3-pip
-sudo pip3 install pip -u --force-reinstall
+sudo pip3 install pip --upgrade --force-reinstall
+```
+
+The last line re-installs pip using pip. This means that
+* We get the latest version (the apt version is often out of date)
+* It aliases pip to always use pip3 (after apt install `pip` is not registered)
+
+## Install VirtualEnv
+``` bash
+sudo pip install virtualenv
+```
+That's the only library we'll install with sudo. All other Python libraries should be installed using the `--user` flag (`pip install example --user`) or in a virtualenvironment
+
+## Create a working virtual environment
+```
+mkdir ~/virtualenvs
+cd ~/virtualenvs
+virtualenv nsenv
+source nsenv/bin/activate
+```
+
+## Install Postgresql 
+```
+sudo apt update
+sudo apt install postgresql
 ```
