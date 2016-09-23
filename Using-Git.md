@@ -1,7 +1,7 @@
 # Using Git
 
 
-## Create a new branch for to work on a feature
+## Create a new branch to work on a feature
 ```
 git checkout -b <feature-echobot>
 ```
